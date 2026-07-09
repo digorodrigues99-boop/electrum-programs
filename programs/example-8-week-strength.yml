@@ -1,0 +1,101 @@
+# Example program — copy this file as a starting point for new programs.
+name: 8-Week Strength Block
+description: Lower/upper split focused on building base strength in the squat, bench, and deadlift.
+
+weeks:
+  - week: 1
+    focus: Accumulation — controlled tempo, leave 2 reps in the tank
+    days:
+      - day: Monday
+        title: Lower Body — Squat Focus
+        blocks:
+          - exercise: Back Squat
+            sets: 4
+            reps: "5"
+            rest_sec: 180
+            tempo: "31X1"
+            load: "75% 1RM"
+            notes: Brace hard before every rep. Depth just below parallel.
+          - exercise: Romanian Deadlift
+            sets: 3
+            reps: "8-10"
+            rest_sec: 120
+            notes: Soft knees, push the hips back, feel the hamstrings load.
+          - exercise: Walking Lunge
+            sets: 3
+            reps: "10 per leg"
+            rest_sec: 90
+          - exercise: Plank
+            sets: 3
+            reps: "45s"
+            rest_sec: 60
+
+      - day: Wednesday
+        title: Upper Body — Bench Focus
+        blocks:
+          - exercise: Barbell Bench Press
+            sets: 4
+            reps: "5"
+            rest_sec: 180
+            load: "75% 1RM"
+            notes: Feet planted, slight arch, touch the same spot every rep.
+          - exercise: Bent-Over Row
+            sets: 4
+            reps: "8"
+            rest_sec: 120
+          - exercise: Overhead Press
+            sets: 3
+            reps: "8"
+            rest_sec: 120
+          - exercise: Face Pull
+            sets: 3
+            reps: "15"
+            rest_sec: 60
+
+      - day: Friday
+        title: Full Body — Deadlift Focus
+        blocks:
+          - exercise: Deadlift
+            sets: 4
+            reps: "4"
+            rest_sec: 240
+            load: "80% 1RM"
+            notes: Reset every rep. No touch-and-go.
+          - exercise: Front Squat
+            sets: 3
+            reps: "6"
+            rest_sec: 150
+          - exercise: Pull-Up
+            sets: 3
+            reps: "AMRAP"
+            rest_sec: 120
+            notes: Stop 1 rep shy of failure.
+          - exercise: Farmer Carry
+            sets: 3
+            reps: "40m"
+            rest_sec: 90
+
+  - week: 2
+    focus: Same movements, add one set or 2.5% load where week 1 felt strong
+    days:
+      - day: Monday
+        title: Lower Body — Squat Focus
+        blocks:
+          - exercise: Back Squat
+            sets: 5
+            reps: "5"
+            rest_sec: 180
+            tempo: "31X1"
+            load: "77.5% 1RM"
+          - exercise: Romanian Deadlift
+            sets: 3
+            reps: "8-10"
+            rest_sec: 120
+          - exercise: Walking Lunge
+            sets: 3
+            reps: "12 per leg"
+            rest_sec: 90
+          - exercise: Plank
+            sets: 3
+            reps: "60s"
+            rest_sec: 60

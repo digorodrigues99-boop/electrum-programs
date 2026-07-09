@@ -1,0 +1,39 @@
+name: Validate & Sync Programs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r sync/requirements.txt
+      - name: Validate programs and assignments
+        run: python sync/sync.py --dry-run
+
+  sync:
+    # Only sync from main, and only once the API key secret exists.
+    if: github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r sync/requirements.txt
+      - name: Sync to Exercise.com
+        env:
+          EXERCISE_COM_API_KEY: ${{ secrets.EXERCISE_COM_API_KEY }}
+        run: |
+          if [ -z "$EXERCISE_COM_API_KEY" ]; then
+            echo "EXERCISE_COM_API_KEY secret not set — skipping sync (validate-only mode)."
+            exit 0
+          fi
+          python sync/sync.py

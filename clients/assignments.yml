@@ -1,0 +1,8 @@
+# Which client gets which program.
+# email must match the client's account in the Electrum Performance app.
+# program is the filename in programs/ without the .yml extension.
+clients:
+  - name: Example Client
+    email: client@example.com
+    program: example-8-week-strength
+    start_date: 2026-07-13
